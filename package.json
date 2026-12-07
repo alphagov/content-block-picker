@@ -30,7 +30,7 @@
     "jsdom": "^31.0.1",
     "lint-staged": "^17.6.3",
     "nunjucks": "^3.2.4",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "sass-embedded": "^1.108.2",
     "typescript": "~6.0.3",
     "typescript-eslint": "^8.74.0",
